@@ -1,0 +1,7 @@
+# H.K. Tuition — Vercel Staging robots.txt
+# NOTE: On live launch (after Jyoti's Door-2 sign-off), replace "Disallow: /" with "Allow: /"
+# and remove the X-Robots-Tag header from vercel.json + meta robots noindex from index.html.
+User-agent: *
+Disallow: /
+
+Sitemap: https://hktuition.vercel.app/sitemap.xml

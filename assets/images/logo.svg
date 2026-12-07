@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 52" width="220" height="52" role="img" aria-label="H.K. Tuition Logo">
+  <defs>
+    <linearGradient id="hkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13294B"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <!-- Crest Mark: Rounded Shield + Open Book -->
+  <rect x="2" y="4" width="44" height="44" rx="11" fill="url(#hkGrad)"/>
+  <!-- Open Book Pages -->
+  <path d="M12 20.5C15.5 19.2 19.8 19.6 24 22V35.5C19.8 33.4 15.5 33 12 34.2V20.5Z" fill="#FFFFFF" opacity="0.96"/>
+  <path d="M36 20.5C32.5 19.2 28.2 19.6 24 22V35.5C28.2 33.4 32.5 33 36 34.2V20.5Z" fill="#DBEAFE"/>
+  <!-- Spark / Graduation Accent -->
+  <circle cx="24" cy="14.5" r="2.7" fill="#F59E0B"/>
+  <!-- Brand Wordmark -->
+  <text x="56" y="27" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="21" font-weight="800" fill="#13294B" letter-spacing="-0.4">H.K. Tuition</text>
+  <text x="57" y="42" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#475569" letter-spacing="0.8">VATVA, AHMEDABAD</text>
+</svg>
