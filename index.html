@@ -1,118 +1,55 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>H.K. Tuition | Jr. KG to 12th Coaching in Vatva Ahmedabad</title>
-  <meta name="description" content="H.K. Tuition in Vatva, Ahmedabad (382405) offers CBSE &amp; GSEB coaching in English, Gujarati &amp; Hindi medium (Jr. KG–12th Commerce/Arts). Book a demo.">
-  <!-- STAGING DIRECTIVE: Change to "index, follow" after Door-2 live approval -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>H.K. Tuition | CBSE &amp; GSEB Tuition in Vatva, Ahmedabad</title>
+  <meta name="description" content="H.K. Tuition offers CBSE &amp; GSEB coaching in Vatva, Ahmedabad for Jr. KG to 12th in English, Gujarati &amp; Hindi medium. Book a free demo class.">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#EEF2F7" id="themeColorMeta">
+  <meta name="theme-color" content="#0B1220" id="themeColorMeta">
   <link rel="canonical" href="https://hktuition.vercel.app/">
-
-  <!-- Open Graph & Social Sharing -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="H.K. Tuition | Jr. KG to 12th Coaching in Vatva, Ahmedabad">
+  <meta property="og:title" content="H.K. Tuition | CBSE &amp; GSEB Tuition in Vatva, Ahmedabad">
   <meta property="og:description" content="Personal-attention CBSE &amp; GSEB coaching in English, Gujarati &amp; Hindi medium at Vatva Canal Road, Ahmedabad (382405). Book your free demo class on WhatsApp.">
   <meta property="og:url" content="https://hktuition.vercel.app/">
-  <meta property="og:image" content="https://hktuition.vercel.app/assets/images/gallery-1.webp">
+  <meta property="og:image" content="https://hktuition.vercel.app/assets/images/hero-imag.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1600">
   <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
-
-  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-
-  <!-- Zero-FOUC Theme Init (Stores ONLY 'light' | 'dark' — zero PII) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('hk_theme');
-        var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-        var theme = dark ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', theme);
-        var meta = document.getElementById('themeColorMeta');
-        if (meta) meta.setAttribute('content', dark ? '#060913' : '#EEF2F7');
-      } catch (e) {}
+        var theme = localStorage.getItem('hk_theme');
+        var selectedTheme = theme === 'light' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', selectedTheme);
+        var themeMeta = document.getElementById('themeColorMeta');
+        if (themeMeta) themeMeta.setAttribute('content', selectedTheme === 'dark' ? '#0B1220' : '#FAFBFD');
+      } catch (error) {}
     })();
   </script>
-
-  <!-- Minimal Critical CSS for Instant 0ms Top Bar + Front Cover Paint (CLS = 0) -->
-  <style id="critical-css">
-    :root{--desk:#EEF2F7;--desk-glow:#F8FAFC;--page:#FFFFFF;--page-border:#E2E8F0;--ink:#0F172A;--ink-body:#334155;--ink-muted:#475569;--indigo:#2563EB;--whatsapp:#15803D;--topbar-bg:rgba(255,255,255,.92);--font-display:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;--font-body:'Inter',system-ui,-apple-system,sans-serif;--topbar-h:56px}
-    [data-theme="dark"]{--desk:#060913;--desk-glow:#0E162B;--page:#0F172A;--page-border:rgba(148,163,184,.22);--ink:#F8FAFC;--ink-body:#CBD5E1;--ink-muted:#94A3B8;--indigo:#60A5FA;--whatsapp:#34D399;--topbar-bg:rgba(6,9,19,.92)}
-    *,*::before,*::after{box-sizing:border-box}
-    body{margin:0;font-family:var(--font-body);color:var(--ink-body);background:radial-gradient(circle at 50% 18%,var(--desk-glow) 0%,var(--desk) 100%);min-height:100vh;overflow-x:clip}
-    .ambient-particles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-    .top-bar{position:fixed;top:0;left:0;right:0;height:var(--topbar-h);z-index:300;background:var(--topbar-bg);border-bottom:1px solid var(--page-border);display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:10px}
-    .brand-link{display:inline-flex;align-items:center;flex-shrink:0;text-decoration:none}
-    .brand-link img{height:32px;width:auto;display:block}
-    [data-theme="dark"] .brand-link{background:#FFFFFF;padding:3px 9px 3px 5px;border-radius:8px}
-    .chapter-tabs{display:none;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
-    @media(min-width:1040px){.chapter-tabs{display:flex}}
-    .book-scroll-track{position:relative;min-height:700vh;z-index:1}
-    .book-stage{position:sticky;top:var(--topbar-h);height:calc(100dvh - var(--topbar-h));width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;perspective:2200px;overflow:hidden;padding:8px 12px 60px}
-    .book-3d{position:relative;width:min(440px,94vw);height:min(540px,calc(100dvh - 184px));transform-style:preserve-3d}
-    @media(min-width:960px){.book-stage{padding:12px 24px 16px}.book-3d{width:min(1080px,92vw);height:min(620px,calc(100dvh - 146px));transform:translateX(-25%)}}
-    .book-leaf{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:left center}
-    @media(min-width:960px){.book-leaf{left:50%;width:50%}}
-    .book-leaf[data-leaf="1"]{z-index:50}
-    .book-leaf[data-leaf="2"]{z-index:40}
-    .book-leaf[data-leaf="3"]{z-index:30}
-    .book-leaf[data-leaf="4"]{z-index:20}
-    .book-leaf[data-leaf="5"]{z-index:10}
-    .page-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--page);border:1px solid var(--page-border);border-radius:12px;overflow:hidden}
-    .page-face.back{transform:rotateY(180deg)}
-    .page-viewport-clip{width:100%;height:100%;overflow:hidden;position:relative}
-    .page-content-inner{min-height:100%;display:flex;flex-direction:column;padding:15px}
-    .cover-face{background:linear-gradient(145deg,#090F1E 0%,#142447 58%,#0D1730 100%);color:#F8FAFC;border:1px solid rgba(251,191,36,.38)}
-    .cover-face .page-content-inner{justify-content:space-between;padding:16px}
-    .cover-face h1{font-family:var(--font-display);font-weight:800;font-size:clamp(1.24rem,3.6vw,1.95rem);line-height:1.16;color:#FFFFFF;margin:0 0 10px;letter-spacing:-.02em}
-    .cover-accent{background:linear-gradient(90deg,#FCD34D 0%,#93C5FD 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .cover-lead{color:#CBD5E1;font-size:clamp(.8rem,1.9vw,.94rem);line-height:1.48;margin:0 0 12px}
-    .cover-pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
-    .cover-pill{font-size:.7rem;font-weight:600;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid rgba(148,163,184,.28);color:#F1F5F9}
-    .cover-ctas{display:flex;flex-wrap:wrap;gap:8px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:var(--font-display);font-weight:700;font-size:.84rem;padding:9px 14px;border-radius:9px;border:1px solid transparent;text-decoration:none;cursor:pointer;min-height:38px}
-    .btn-gold{background:linear-gradient(135deg,#FCD34D 0%,#F59E0B 100%);color:#090F1E}
-    .btn-outline-light{background:rgba(255,255,255,.09);color:#FFFFFF;border-color:rgba(148,163,184,.42)}
-    .hide-mobile{display:none}
-    @media(min-width:640px){.hide-mobile{display:inline-flex}}
-  </style>
-  <noscript>
-    <style>
-      .book-scroll-track{min-height:auto!important}
-      .book-stage{position:static!important;height:auto!important;overflow:visible!important}
-      .book-3d{width:min(760px,95vw)!important;height:auto!important;transform:none!important}
-      .book-leaf{position:static!important;width:100%!important;transform:none!important}
-      .page-face{position:static!important;transform:none!important;margin-bottom:18px}
-      .book-controls,.chapter-nav,.mobile-chapter-strip,.ambient-particles{display:none!important}
-    </style>
-  </noscript>
-
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-gsap-book">
-
-  <!-- Google Analytics 4 (GA4) — Replace G-XXXXXXXXXX with your live Measurement ID -->
+  <link rel="stylesheet" href="assets/css/style.css?v=20261209-logo-loader">
+  <noscript><style>.site-loader { display: none !important; }</style></noscript>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag(){ window.dataLayer.push(arguments); }
     (function () {
       var gaId = 'G-XXXXXXXXXX';
-      window.HK_GA4_ID = gaId;
       if (/^G-[A-Z0-9]+$/i.test(gaId) && gaId !== 'G-XXXXXXXXXX') {
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId);
-        document.head.appendChild(s);
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId);
+        document.head.appendChild(script);
         gtag('js', new Date());
-        gtag('config', gaId, location.protocol === 'https:' ? { anonymize_ip: true, cookie_flags: 'SameSite=None;Secure' } : { anonymize_ip: true });
+        gtag('config', gaId, { anonymize_ip: true });
       }
     })();
   </script>
-
-  <!-- Structured Data: EducationalOrganization, Courses, FAQPage, BreadcrumbList -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -123,9 +60,9 @@
         "name": "H.K. Tuition",
         "url": "https://hktuition.vercel.app/",
         "logo": "https://hktuition.vercel.app/assets/images/logo.svg",
-        "image": "https://hktuition.vercel.app/assets/images/gallery-1.webp",
+        "image": "https://hktuition.vercel.app/assets/images/hero-imag.webp",
         "telephone": "+91-70433-14954",
-        "description": "Personal-attention CBSE and GSEB tuition in Vatva, Ahmedabad for Jr. KG to 12th Commerce and Arts across English, Gujarati, and Hindi mediums.",
+        "description": "CBSE and GSEB tuition in Vatva, Ahmedabad, for Jr. KG to 12th Commerce and Arts in English, Gujarati, and Hindi medium.",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "B-304, Swaminarayan Park-8, Near Dev Manek Residency, Vatva Canal Road, Vatva",
@@ -134,40 +71,37 @@
           "postalCode": "382405",
           "addressCountry": "IN"
         },
-        "areaServed": {
-          "@type": "Place",
-          "name": "Vatva, Ahmedabad"
-        },
+        "areaServed": { "@type": "Place", "name": "Vatva, Ahmedabad" },
         "knowsLanguage": ["English", "Gujarati", "Hindi"]
       },
       {
         "@type": "Course",
         "name": "Jr. KG to 4th Std — Foundation All Subjects",
-        "description": "All subjects coaching with reading, writing, homework support, and English/Maths doubt clearing.",
+        "description": "English, Maths, EVS, Hindi, Gujarati, and Foundation, with Rajni Rathore and English and Maths doubt support from Shivani Rathore.",
         "provider": { "@id": "https://hktuition.vercel.app/#organization" }
       },
       {
         "@type": "Course",
         "name": "5th to 8th Std — Core School Subjects",
-        "description": "Concept-first coaching in Science, Social Science (SS), English, and Maths for CBSE and GSEB students.",
+        "description": "Science, Social Science, English, and Maths taught by Shivani Rathore.",
         "provider": { "@id": "https://hktuition.vercel.app/#organization" }
       },
       {
         "@type": "Course",
-        "name": "9th & 10th Std — Board Exam Preparation",
-        "description": "Structured board exam preparation in Science, Social Science (SS), English, and Maths with regular tests.",
+        "name": "9th and 10th Std — Board Exam Preparation",
+        "description": "Science, Social Science, English, and Maths with board exam preparation by Shivani Rathore.",
         "provider": { "@id": "https://hktuition.vercel.app/#organization" }
       },
       {
         "@type": "Course",
-        "name": "11th & 12th Commerce Coaching",
-        "description": "Focused coaching for Accounts (A/C), Statistics (Stat), Economics (Eco), Business Administration (BA), and English.",
+        "name": "11th and 12th Commerce",
+        "description": "Accounts, Statistics, Economics, Business Administration, and English taught by Shivani Rathore.",
         "provider": { "@id": "https://hktuition.vercel.app/#organization" }
       },
       {
         "@type": "Course",
-        "name": "11th & 12th Arts Coaching",
-        "description": "Board-focused coaching for Business Administration (BA), Economics (Eco), English, Psychology, and Philosophy.",
+        "name": "11th and 12th Arts",
+        "description": "Business Administration, Economics, English, Psychology, and Philosophy taught by Shivani Rathore.",
         "provider": { "@id": "https://hktuition.vercel.app/#organization" }
       },
       {
@@ -175,638 +109,342 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What boards and mediums are taught at H.K. Tuition in Vatva?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "H.K. Tuition teaches both CBSE and GSEB students across English Medium, Gujarati Medium, and Hindi Medium from Jr. KG to 12th Commerce and Arts."
-            }
+            "name": "What boards and mediums does H.K. Tuition teach?",
+            "acceptedAnswer": { "@type": "Answer", "text": "H.K. Tuition teaches CBSE and GSEB students in English, Gujarati, and Hindi medium from Jr. KG to 12th Commerce and Arts." }
           },
           {
             "@type": "Question",
-            "name": "How can parents book a free demo class at H.K. Tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Parents can book a free demo class by messaging +91 70433 14954 on WhatsApp or calling directly with the student's class, board, and medium."
-            }
+            "name": "When are tuition batches held?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Multiple flexible morning and evening batches are tailored by standard and medium." }
           },
           {
             "@type": "Question",
-            "name": "When are tuition batches held at H.K. Tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "H.K. Tuition runs multiple flexible morning and evening batches tailored to each school shift so students can attend comfortably after or before school."
-            }
+            "name": "Do students receive personal attention and doubt solving?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Small, structured batches include personal attention, regular tests, and dedicated doubt-solving sessions." }
           },
           {
             "@type": "Question",
-            "name": "Which teachers handle primary classes versus board classes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Rajni Rathore teaches Jr. KG to 4th Std (all subjects) with English and Maths doubt support from Shivani Rathore, while Shivani Rathore leads 5th to 10th Std and 11th–12th Commerce and Arts."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Where is H.K. Tuition located in Vatva, Ahmedabad?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "H.K. Tuition is located at B-304, Swaminarayan Park-8, Near Dev Manek Residency, Vatva Canal Road, Vatva, Ahmedabad, Gujarat 382405."
-            }
+            "name": "How can I book a demo class?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Complete the demo inquiry form and choose the consent checkbox to open a pre-filled WhatsApp message to +91 70433 14954, or call the same number." }
           }
         ]
       },
       {
         "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://hktuition.vercel.app/"
-          }
-        ]
+        "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://hktuition.vercel.app/" }]
       }
     ]
   }
   </script>
 </head>
 <body>
-  <!-- Decorative Ambient Particle Layer (Lazy-initialized after 0ms Cover paint) -->
-  <canvas id="ambientParticles" class="ambient-particles" aria-hidden="true"></canvas>
-
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-
-  <!-- Always-Visible Slim Top Bar with Chapter Tabs, Light/Dark Toggle & Quick CTAs -->
-  <header class="top-bar">
-    <a href="#bookScrollTrack" class="brand-link" aria-label="H.K. Tuition Home">
-      <img src="/assets/images/logo.svg" alt="H.K. Tuition — Vatva, Ahmedabad" width="220" height="52">
-    </a>
-
-    <nav class="chapter-nav" aria-label="Book Chapters">
-      <ul class="chapter-tabs">
-        <li><button type="button" class="chapter-tab is-active" data-face-target="0" aria-current="page">Cover</button></li>
-        <li><button type="button" class="chapter-tab" data-face-target="1">Batch Finder</button></li>
-        <li><button type="button" class="chapter-tab" data-face-target="2">Courses</button></li>
-        <li><button type="button" class="chapter-tab" data-face-target="4">Teachers</button></li>
-        <li><button type="button" class="chapter-tab" data-face-target="5">Gallery</button></li>
-        <li><button type="button" class="chapter-tab" data-face-target="6">FAQs</button></li>
-        <li><button type="button" class="chapter-tab" data-face-target="7">Map &amp; Demo</button></li>
-      </ul>
-    </nav>
-
-    <div class="top-actions">
-      <button type="button" id="themeToggleBtn" class="theme-toggle" aria-label="Switch to Dark Mode" aria-pressed="false" title="Toggle Light or Dark Theme">
-        <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"></circle>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-        </svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <span id="themeToggleLabel" class="theme-label">Dark</span>
+  <div class="site-loader" id="siteLoader" role="status" aria-live="polite" aria-label="Loading H.K. Tuition">
+    <div class="site-loader-card">
+      <div class="loader-logo-frame">
+        <img class="loader-logo" src="assets/images/logo.svg" alt="H.K. Tuition" width="220" height="52">
+      </div>
+      <p class="loader-caption">Opening your learning space</p>
+      <div class="loader-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#home" aria-label="H.K. Tuition home">
+        <img src="assets/images/logo.svg" alt="H.K. Tuition" width="220" height="52">
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#courses">Courses</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#story">Our approach</a>
+        <a href="#location">Location</a>
+      </nav>
+      <button type="button" id="themeToggleBtn" class="theme-toggle" aria-label="Switch to light mode" aria-pressed="true" title="Toggle light or dark theme">
+        <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z"/></svg>
+        <span id="themeToggleLabel">Light</span>
       </button>
-
-      <a href="tel:+917043314954" class="btn btn-outline btn-sm hide-mobile magnetic-btn" data-track="call" data-location="topbar">Call +91 70433 14954</a>
-      <a href="https://wa.me/917043314954?text=Hello%20H.K.%20Tuition%2C%20I%20would%20like%20to%20book%20a%20Free%20Demo%20Class." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm magnetic-btn" data-track="whatsapp" data-location="topbar">WhatsApp Demo</a>
     </div>
   </header>
 
-  <!-- Main 1:1 Scroll-Scrubbed 3D Interactive Book Track -->
   <main id="main-content">
-    <div id="bookScrollTrack" class="book-scroll-track">
-      <div id="bookStage" class="book-stage">
-        <!-- Mobile & Tablet Chapter Pill Bar -->
-        <nav class="mobile-chapter-strip" aria-label="Mobile Book Chapters">
-          <ul class="chapter-tabs-mobile">
-            <li><button type="button" class="chapter-tab is-active" data-face-target="0" aria-current="page">Cover</button></li>
-            <li><button type="button" class="chapter-tab" data-face-target="1">Batch Finder</button></li>
-            <li><button type="button" class="chapter-tab" data-face-target="2">Courses</button></li>
-            <li><button type="button" class="chapter-tab" data-face-target="4">Teachers</button></li>
-            <li><button type="button" class="chapter-tab" data-face-target="5">Gallery</button></li>
-            <li><button type="button" class="chapter-tab" data-face-target="6">FAQs</button></li>
-            <li><button type="button" class="chapter-tab" data-face-target="7">Map &amp; Demo</button></li>
-          </ul>
-        </nav>
-
-        <div id="book3d" class="book-3d" role="region" aria-label="H.K. Tuition Interactive 3D Book">
-          <div class="book-spine-shadow" aria-hidden="true"></div>
-
-          <!-- ==================== LEAF 1: COVER / BATCH FINDER ==================== -->
-          <div class="book-leaf" data-leaf="1">
-            <!-- Face 0: Modern 2026 Front Cover -->
-            <section class="page-face front cover-face" data-face-idx="0" aria-label="H.K. Tuition Book Cover">
-              <div class="cover-glow" aria-hidden="true"></div>
-              <div class="page-curl-sheen" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="cover-top">
-                    <span class="cover-kicker">Vatva Canal Road, Ahmedabad &middot; 382405</span>
-                    <h1>H.K. Tuition &mdash; <span class="cover-accent">Personal-Attention</span> Coaching for Jr. KG to 12th</h1>
-                    <p class="cover-lead">
-                      Concept-first guidance for <strong>CBSE &amp; GSEB</strong> students across <strong>English, Gujarati, and Hindi Medium</strong> with flexible morning &amp; evening batches.
-                    </p>
-                    <div class="cover-pills">
-                      <span class="cover-pill">CBSE &amp; GSEB</span>
-                      <span class="cover-pill">English &middot; Gujarati &middot; Hindi</span>
-                      <span class="cover-pill">Jr. KG to 12th (Com. &amp; Arts)</span>
-                    </div>
-                    <div class="cover-ctas">
-                      <a href="https://wa.me/917043314954?text=Hello%20H.K.%20Tuition%2C%20I%20would%20like%20to%20book%20a%20Free%20Demo%20Class." target="_blank" rel="noopener noreferrer" class="btn btn-gold magnetic-btn" data-track="whatsapp" data-location="book_cover">Book Free Demo</a>
-                      <a href="tel:+917043314954" class="btn btn-outline-light magnetic-btn" data-track="call" data-location="book_cover">Call +91 70433 14954</a>
-                    </div>
-                  </div>
-                  <div class="cover-footer">
-                    <span>B-304, Swaminarayan Park-8, Vatva</span>
-                    <button type="button" id="coverFlipCue" class="cover-flip-cue">Scroll or Drag to Flip &rarr;</button>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <!-- Face 1: Quick Batch Finder -->
-            <section class="page-face back" data-face-idx="1" aria-label="Find Your Child's Batch">
-              <div class="page-cast-shadow" aria-hidden="true"></div>
-              <div class="page-curl-sheen" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="page-header">
-                    <span class="page-kicker">01 &middot; Quick Finder</span>
-                    <span class="page-num">Page 01</span>
-                  </div>
-                  <h2 class="page-title kinetic-item">Find Your Child's Batch</h2>
-                  <p class="page-intro kinetic-item">Choose class, board, and medium to see covered subjects, assigned faculty, and book a free demo on WhatsApp.</p>
-
-                  <div class="form-group kinetic-item">
-                    <label for="selectorStd">Student Class / Stream</label>
-                    <select id="selectorStd" class="form-control">
-                      <option value="Jr. KG to 4th Std">Jr. KG to 4th Std (All Subjects)</option>
-                      <option value="5th to 8th Std">5th to 8th Std (Core Subjects)</option>
-                      <option value="9th & 10th Std" selected>9th &amp; 10th Std (Board Prep)</option>
-                      <option value="11th & 12th Commerce">11th &amp; 12th Commerce</option>
-                      <option value="11th & 12th Arts">11th &amp; 12th Arts</option>
-                    </select>
-                  </div>
-
-                  <div class="form-row-2 kinetic-item">
-                    <div class="form-group">
-                      <label for="selectorBoard">School Board</label>
-                      <select id="selectorBoard" class="form-control">
-                        <option value="GSEB">GSEB (Gujarat Board)</option>
-                        <option value="CBSE">CBSE</option>
-                      </select>
-                    </div>
-
-                    <div class="form-group">
-                      <label for="selectorMedium">Study Medium</label>
-                      <select id="selectorMedium" class="form-control">
-                        <option value="English Medium">English Medium</option>
-                        <option value="Gujarati Medium">Gujarati Medium</option>
-                        <option value="Hindi Medium">Hindi Medium</option>
-                      </select>
-                    </div>
-                  </div>
-
-                  <div id="selectorPreview" class="selector-preview kinetic-item" aria-live="polite"></div>
-
-                  <a id="selectorWhatsAppCta" href="https://wa.me/917043314954" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block magnetic-btn kinetic-item" data-track="whatsapp" data-location="book_selector">
-                    Check Batch Timings on WhatsApp
-                  </a>
-
-                  <div class="page-footer-note">
-                    <span>CBSE &amp; GSEB &middot; All 3 Mediums</span>
-                    <span>Scroll to turn page &rarr;</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Personal attention in Vatva, Ahmedabad</p>
+          <h1 id="hero-title">Build understanding.<br><span>Grow with confidence.</span></h1>
+          <p class="hero-lead">CBSE &amp; GSEB coaching for Jr. KG to 12th, with <strong>English, Gujarati &amp; Hindi Medium</strong>.</p>
+          <div class="trust-chips" aria-label="Tuition highlights">
+            <span>Small batches</span><span>Regular tests</span><span>Dedicated doubt solving</span>
           </div>
-
-          <!-- ==================== LEAF 2: JR. KG–10TH / 11TH–12TH ==================== -->
-          <div class="book-leaf" data-leaf="2">
-            <!-- Face 2: Jr. KG to 10th Std -->
-            <section class="page-face front" data-face-idx="2" aria-label="Jr. KG to 10th Std Courses">
-              <div class="page-cast-shadow" aria-hidden="true"></div>
-              <div class="page-curl-sheen" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="page-header">
-                    <span class="page-kicker">02 &middot; School Foundation</span>
-                    <span class="page-num">Page 02</span>
-                  </div>
-                  <h2 class="page-title kinetic-item">Jr. KG to 10th Std Programs</h2>
-                  <p class="page-intro kinetic-item">Structured daily coaching across <strong>CBSE &amp; GSEB</strong> in English, Gujarati, and Hindi Medium.</p>
-
-                  <div class="card-stack">
-                    <article class="course-card spotlight-card kinetic-item">
-                      <div class="course-head">
-                        <h3>Jr. KG to 4th Std</h3>
-                        <span class="badge-pill">Primary</span>
-                      </div>
-                      <ul class="chip-list">
-                        <li>All Subjects</li>
-                        <li>Reading &amp; Writing</li>
-                        <li>Daily Homework</li>
-                      </ul>
-                      <p class="course-meta"><strong>Teacher:</strong> Rajni Rathore (English &amp; Maths doubts: Shivani Rathore)</p>
-                    </article>
-
-                    <article class="course-card spotlight-card kinetic-item">
-                      <div class="course-head">
-                        <h3>5th to 8th Std</h3>
-                        <span class="badge-pill">Middle</span>
-                      </div>
-                      <ul class="chip-list">
-                        <li>Science</li>
-                        <li>Social Science (SS)</li>
-                        <li>English</li>
-                        <li>Maths</li>
-                      </ul>
-                      <p class="course-meta"><strong>Teacher:</strong> Shivani Rathore &middot; Concept &amp; Test Focus</p>
-                    </article>
-
-                    <article class="course-card accent-indigo spotlight-card kinetic-item">
-                      <div class="course-head">
-                        <h3>9th &amp; 10th Std</h3>
-                        <span class="badge-pill">Board Prep</span>
-                      </div>
-                      <ul class="chip-list">
-                        <li>Science</li>
-                        <li>Social Science (SS)</li>
-                        <li>English</li>
-                        <li>Maths</li>
-                      </ul>
-                      <p class="course-meta"><strong>Teacher:</strong> Shivani Rathore &middot; Board Paper Practice</p>
-                    </article>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <!-- Face 3: 11th & 12th Commerce & Arts + Batch Highlights -->
-            <section class="page-face back" data-face-idx="3" aria-label="11th and 12th Commerce and Arts">
-              <div class="page-cast-shadow" aria-hidden="true"></div>
-              <div class="page-curl-sheen" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="page-header">
-                    <span class="page-kicker">03 &middot; Higher Secondary</span>
-                    <span class="page-num">Page 03</span>
-                  </div>
-                  <h2 class="page-title kinetic-item">11th &amp; 12th Commerce &amp; Arts</h2>
-                  <p class="page-intro kinetic-item">Focused board-exam coaching with written practice, doubt clearing, and flexible batch slots.</p>
-
-                  <div class="card-stack">
-                    <article class="course-card accent-gold spotlight-card kinetic-item">
-                      <div class="course-head">
-                        <h3>11th &amp; 12th Commerce</h3>
-                        <span class="badge-pill">CBSE &amp; GSEB</span>
-                      </div>
-                      <ul class="chip-list">
-                        <li>Accounts (A/C)</li>
-                        <li>Statistics (Stat)</li>
-                        <li>Economics (Eco)</li>
-                        <li>Business Admin (BA)</li>
-                        <li>English</li>
-                      </ul>
-                      <p class="course-meta"><strong>Lead Educator:</strong> Shivani Rathore &middot; All 3 Mediums</p>
-                    </article>
-
-                    <article class="course-card accent-emerald spotlight-card kinetic-item">
-                      <div class="course-head">
-                        <h3>11th &amp; 12th Arts</h3>
-                        <span class="badge-pill">CBSE &amp; GSEB</span>
-                      </div>
-                      <ul class="chip-list">
-                        <li>Business Admin (BA)</li>
-                        <li>Economics (Eco)</li>
-                        <li>English</li>
-                        <li>Psychology</li>
-                        <li>Philosophy</li>
-                      </ul>
-                      <p class="course-meta"><strong>Lead Educator:</strong> Shivani Rathore &middot; All 3 Mediums</p>
-                    </article>
-                  </div>
-
-                  <div class="highlight-grid kinetic-item">
-                    <div class="highlight-box spotlight-card">
-                      <strong>Morning &amp; Evening Batches</strong>
-                      <span>Slots aligned to morning and afternoon school shifts.</span>
-                    </div>
-                    <div class="highlight-box spotlight-card">
-                      <strong>Regular Tests &amp; Updates</strong>
-                      <span>Chapter tests, homework checks &amp; direct parent updates.</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-          </div>
-
-          <!-- ==================== LEAF 3: TEACHERS / BENTO GALLERY ==================== -->
-          <div class="book-leaf" data-leaf="3">
-            <!-- Face 4: Meet Your Teachers -->
-            <section class="page-face front" data-face-idx="4" aria-label="Meet Your Teachers">
-              <div class="page-cast-shadow" aria-hidden="true"></div>
-              <div class="page-curl-sheen" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="page-header">
-                    <span class="page-kicker">04 &middot; Mentors</span>
-                    <span class="page-num">Page 04</span>
-                  </div>
-                  <h2 class="page-title kinetic-item">Meet Your Teachers</h2>
-                  <p class="page-intro kinetic-item">Dedicated educators who personally review notebooks, clear doubts, and guide every student.</p>
-
-                  <div class="card-stack">
-                    <article class="faculty-card spotlight-card kinetic-item">
-                      <img src="/assets/images/shivani-portrait.webp" alt="Shivani Rathore — Lead Educator at H.K. Tuition, Vatva Ahmedabad" class="faculty-photo" width="480" height="600" loading="lazy" decoding="async">
-                      <div>
-                        <h3>Shivani Rathore</h3>
-                        <p class="faculty-role">Lead Educator &middot; 5th to 12th (Com. &amp; Arts)</p>
-                        <p class="faculty-bio">Teaches Science, SS, English &amp; Maths (5th–10th) and full Commerce &amp; Arts (11th–12th), plus English/Maths doubt clearing for primary kids.</p>
-                      </div>
-                    </article>
-
-                    <article class="faculty-card spotlight-card kinetic-item">
-                      <img src="/assets/images/rajni-portrait.webp" alt="Rajni Rathore — Primary Wing Educator at H.K. Tuition, Vatva Ahmedabad" class="faculty-photo" width="480" height="600" loading="lazy" decoding="async">
-                      <div>
-                        <h3>Rajni Rathore</h3>
-                        <p class="faculty-role">Primary Wing &middot; Jr. KG to 4th Std</p>
-                        <p class="faculty-bio">Guides young learners across all subjects with patient reading practice, handwriting care, and daily school homework discipline.</p>
-                      </div>
-                    </article>
-                  </div>
-
-                  <div class="page-footer-note">
-                    <span>Small-batch attention in all 3 mediums</span>
-                    <a href="https://wa.me/917043314954?text=Hello%20H.K.%20Tuition%2C%20I%20would%20like%20to%20book%20a%20demo%20class%20with%20your%20teachers." target="_blank" rel="noopener noreferrer" data-track="whatsapp" data-location="page_4_teachers">Ask Teacher Availability &rarr;</a>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <!-- Face 5: Student Life Bento Gallery -->
-            <section class="page-face back" data-face-idx="5" aria-label="Student Life Gallery">
-              <div class="page-cast-shadow" aria-hidden="true"></div>
-              <div class="page-curl-sheen" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="page-header">
-                    <span class="page-kicker">05 &middot; Student Life</span>
-                    <span class="page-num">Page 05</span>
-                  </div>
-                  <h2 class="page-title kinetic-item">Confidence Beyond Textbooks</h2>
-                  <p class="page-intro kinetic-item">Warm moments from picnics, celebrations, and outings in Vatva. Tap any photo to zoom.</p>
-
-                  <div class="bento-gallery">
-                    <figure class="bento-tile bento-lead kinetic-item" tabindex="0" role="button" aria-label="Zoom photo: Student Outdoor Picnic and Bonding">
-                      <img src="/assets/images/gallery-1.webp" alt="H.K. Tuition students enjoying an outdoor group picnic in Ahmedabad" width="900" height="675" loading="lazy" decoding="async">
-                      <figcaption>Student Outdoor Picnic &amp; Bonding</figcaption>
-                    </figure>
-
-                    <figure class="bento-tile kinetic-item" tabindex="0" role="button" aria-label="Zoom photo: Classroom Celebrations">
-                      <img src="/assets/images/gallery-3.webp" alt="H.K. Tuition classroom celebration with students and mentors" width="900" height="506" loading="lazy" decoding="async">
-                      <figcaption>Classroom Celebrations</figcaption>
-                    </figure>
-
-                    <figure class="bento-tile kinetic-item" tabindex="0" role="button" aria-label="Zoom photo: Educational Outing">
-                      <img src="/assets/images/gallery-2.webp" alt="H.K. Tuition students during an educational group outing" width="900" height="404" loading="lazy" decoding="async">
-                      <figcaption>Educational Outing</figcaption>
-                    </figure>
-
-                    <figure class="bento-tile kinetic-item" tabindex="0" role="button" aria-label="Zoom photo: Supportive Peer Community">
-                      <img src="/assets/images/gallery-4.webp" alt="Students smiling together during an H.K. Tuition activity day" width="900" height="506" loading="lazy" decoding="async">
-                      <figcaption>Supportive Peer Community</figcaption>
-                    </figure>
-
-                    <figure class="bento-tile kinetic-item" tabindex="0" role="button" aria-label="Zoom photo: Confidence and Joy Beyond Exams">
-                      <img src="/assets/images/gallery-5.webp" alt="H.K. Tuition students enjoying a weekend outdoor activity" width="900" height="506" loading="lazy" decoding="async">
-                      <figcaption>Confidence &amp; Joy Beyond Exams</figcaption>
-                    </figure>
-                  </div>
-                </div>
-              </div>
-            </section>
-          </div>
-
-          <!-- ==================== LEAF 4: FAQS / VATVA MAP ==================== -->
-          <div class="book-leaf" data-leaf="4">
-            <!-- Face 6: 5 Answer-First Parent FAQs -->
-            <section class="page-face front" data-face-idx="6" aria-label="Frequently Asked Questions">
-              <div class="page-cast-shadow" aria-hidden="true"></div>
-              <div class="page-curl-sheen" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="page-header">
-                    <span class="page-kicker">06 &middot; Parent Answers</span>
-                    <span class="page-num">Page 06</span>
-                  </div>
-                  <h2 class="page-title kinetic-item">Frequently Asked Questions</h2>
-                  <p class="page-intro kinetic-item">Direct answers for Vatva parents exploring CBSE &amp; GSEB admissions.</p>
-
-                  <div class="faq-list">
-                    <div class="faq-item kinetic-item">
-                      <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-1">
-                        <span>What boards and mediums are taught at H.K. Tuition?</span>
-                        <span class="faq-icon" aria-hidden="true">+</span>
-                      </button>
-                      <div id="faq-1" class="faq-panel">
-                        Both <strong>CBSE</strong> and <strong>GSEB</strong> students in <strong>English, Gujarati, and Hindi Medium</strong> from Jr. KG to 12th Commerce &amp; Arts.
-                      </div>
-                    </div>
-
-                    <div class="faq-item kinetic-item">
-                      <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-2">
-                        <span>How can parents book a free demo class?</span>
-                        <span class="faq-icon" aria-hidden="true">+</span>
-                      </button>
-                      <div id="faq-2" class="faq-panel" hidden>
-                        Message <strong>+91 70433 14954</strong> on WhatsApp or call directly with your child's class, board, and medium.
-                      </div>
-                    </div>
-
-                    <div class="faq-item kinetic-item">
-                      <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-3">
-                        <span>When are tuition batches held?</span>
-                        <span class="faq-icon" aria-hidden="true">+</span>
-                      </button>
-                      <div id="faq-3" class="faq-panel" hidden>
-                        Multiple flexible <strong>morning and evening batches</strong> aligned to each school's shift timings.
-                      </div>
-                    </div>
-
-                    <div class="faq-item kinetic-item">
-                      <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-4">
-                        <span>Which teacher handles Jr. KG–4th vs 5th–12th?</span>
-                        <span class="faq-icon" aria-hidden="true">+</span>
-                      </button>
-                      <div id="faq-4" class="faq-panel" hidden>
-                        <strong>Rajni Rathore</strong> teaches Jr. KG–4th Std (English/Maths doubts by <strong>Shivani Rathore</strong>); <strong>Shivani Rathore</strong> leads 5th–12th.
-                      </div>
-                    </div>
-
-                    <div class="faq-item kinetic-item">
-                      <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-5">
-                        <span>Where is H.K. Tuition located in Vatva?</span>
-                        <span class="faq-icon" aria-hidden="true">+</span>
-                      </button>
-                      <div id="faq-5" class="faq-panel" hidden>
-                        B-304, Swaminarayan Park-8, Near Dev Manek Residency, Vatva Canal Road, Vatva, Ahmedabad, Gujarat 382405.
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <!-- Face 7: Vatva Location & Google Map -->
-            <section class="page-face back" data-face-idx="7" aria-label="H.K. Tuition Location and Google Map">
-              <div class="page-cast-shadow" aria-hidden="true"></div>
-              <div class="page-curl-sheen" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="page-header">
-                    <span class="page-kicker">07 &middot; Visit Us</span>
-                    <span class="page-num">Page 07</span>
-                  </div>
-                  <h2 class="page-title kinetic-item">Vatva Center Location &amp; Map</h2>
-
-                  <ul class="nap-list kinetic-item">
-                    <li>
-                      <strong>Address</strong>
-                      B-304, Swaminarayan Park-8, Near Dev Manek Residency, Vatva Canal Road, Vatva, Ahmedabad, Gujarat 382405
-                    </li>
-                    <li>
-                      <strong>Phone &amp; WhatsApp</strong>
-                      <a href="tel:+917043314954" data-track="call" data-location="map_page">+91 70433 14954</a>
-                      &middot; CBSE &amp; GSEB (Eng, Guj, Hin)
-                    </li>
-                  </ul>
-
-                  <iframe
-                    class="map-frame kinetic-item"
-                    title="H.K. Tuition Location Map — Swaminarayan Park-8, Vatva Canal Road, Ahmedabad 382405"
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"
-                    src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1sSwaminarayan+Park-8,+Vatva+Canal+Road,+Vatva,+Ahmedabad,+Gujarat+382405">
-                  </iframe>
-
-                  <div class="page-footer-note">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Swaminarayan+Park-8,+Vatva+Canal+Road,+Vatva,+Ahmedabad,+Gujarat+382405" target="_blank" rel="noopener noreferrer">Open Directions in Google Maps &rarr;</a>
-                    <span>Pincode: 382405</span>
-                  </div>
-                </div>
-              </div>
-            </section>
-          </div>
-
-          <!-- ==================== LEAF 5: BACK COVER DEMO FORM ==================== -->
-          <div class="book-leaf" data-leaf="5">
-            <!-- Face 8: Book Your Free Demo Class Form & Footer -->
-            <section class="page-face front back-cover-face" data-face-idx="8" aria-label="Book a Free Demo Class Form">
-              <div class="page-cast-shadow" aria-hidden="true"></div>
-              <div class="page-viewport-clip">
-                <div class="page-content-inner">
-                  <div class="page-header">
-                    <span class="page-kicker">08 &middot; Admissions</span>
-                    <span class="page-num">Back Cover</span>
-                  </div>
-                  <h2 class="page-title kinetic-item">Book Your Free Demo Class</h2>
-
-                  <form id="demoInquiryForm" class="kinetic-item" novalidate>
-                    <div class="form-group">
-                      <label for="parentName">Parent / Student Name *</label>
-                      <input type="text" id="parentName" name="parentName" class="form-control" placeholder="e.g., Priya Patel" required autocomplete="name">
-                    </div>
-
-                    <div class="form-row-2">
-                      <div class="form-group">
-                        <label for="inquiryClass">Class / Stream *</label>
-                        <select id="inquiryClass" name="inquiryClass" class="form-control">
-                          <option value="Jr. KG to 4th Std">Jr. KG to 4th Std</option>
-                          <option value="5th to 8th Std">5th to 8th Std</option>
-                          <option value="9th & 10th Std" selected>9th &amp; 10th Std</option>
-                          <option value="11th & 12th Commerce">11th &amp; 12th Commerce</option>
-                          <option value="11th & 12th Arts">11th &amp; 12th Arts</option>
-                        </select>
-                      </div>
-
-                      <div class="form-group">
-                        <label for="inquiryTiming">Preferred Batch</label>
-                        <select id="inquiryTiming" name="inquiryTiming" class="form-control">
-                          <option value="Morning Batch">Morning Batch</option>
-                          <option value="Evening Batch">Evening Batch</option>
-                          <option value="Any Available Slot">Any Available Slot</option>
-                        </select>
-                      </div>
-                    </div>
-
-                    <div class="form-group">
-                      <label for="inquiryBoardMedium">Board &amp; Medium *</label>
-                      <select id="inquiryBoardMedium" name="inquiryBoardMedium" class="form-control">
-                        <option value="GSEB - English Medium">GSEB &middot; English Medium</option>
-                        <option value="GSEB - Gujarati Medium">GSEB &middot; Gujarati Medium</option>
-                        <option value="GSEB - Hindi Medium">GSEB &middot; Hindi Medium</option>
-                        <option value="CBSE - English Medium">CBSE &middot; English Medium</option>
-                        <option value="CBSE - Gujarati Medium">CBSE &middot; Gujarati Medium</option>
-                        <option value="CBSE - Hindi Medium">CBSE &middot; Hindi Medium</option>
-                      </select>
-                    </div>
-
-                    <!-- Optional Cloudflare Turnstile widget placeholder if connected to a backend later -->
-                    <!-- <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY"></div> -->
-
-                    <label class="dpdp-check" for="dpdpConsent">
-                      <input type="checkbox" id="dpdpConsent" required>
-                      <span>I consent to share these inquiry details with H.K. Tuition on WhatsApp solely to schedule a demo class (<a href="/privacy-dpdp">DPDP Privacy Notice</a>).</span>
-                    </label>
-
-                    <button type="submit" class="btn btn-whatsapp btn-block magnetic-btn">
-                      Send Demo Request on WhatsApp
-                    </button>
-                    <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
-                  </form>
-
-                  <footer class="page-footer-note">
-                    <span>&copy; 2026 H.K. Tuition, Vatva</span>
-                    <a href="/privacy-dpdp">Privacy &amp; DPDP</a>
-                  </footer>
-                </div>
-              </div>
-            </section>
-          </div>
-
         </div>
 
-        <!-- Prev / Live Scrub Progress / Next Controls -->
-        <div class="book-controls" aria-label="Book Page Controls">
-          <button type="button" id="prevPageBtn" class="ctrl-btn" disabled aria-label="Previous Page">&larr; Prev</button>
-          <div class="spread-progress-box">
-            <span id="spreadIndicator" class="spread-indicator" aria-live="polite">Cover &middot; H.K. Tuition</span>
-            <div class="scrub-bar-track" aria-hidden="true"><span id="scrubProgressFill" class="scrub-bar-fill"></span></div>
+        <div class="hero-visual" data-tilt-card>
+          <div class="ambient-scene" aria-hidden="true">
+            <span class="ambient-orb orb-one"></span><span class="ambient-orb orb-two"></span>
+            <span class="ambient-ring ring-one"></span><span class="ambient-ring ring-two"></span>
           </div>
-          <button type="button" id="nextPageBtn" class="ctrl-btn" aria-label="Next Page">Next &rarr;</button>
+          <div class="portrait-frame">
+            <div class="portrait-frame-inner">
+              <img class="hero-portrait" src="assets/images/hero-imag.webp" alt="Shivani Rathore, lead educator at H.K. Tuition" width="1200" height="1600" loading="eager" fetchpriority="high" decoding="async">
+              <div class="portrait-caption"><span class="caption-label">Meet your educator</span><strong>Shivani Rathore</strong><span>Lead Educator · 5th to 12th</span></div>
+            </div>
+          </div>
+          <span class="visual-spark spark-one" aria-hidden="true">✦</span><span class="visual-spark spark-two" aria-hidden="true">✧</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://wa.me/917043314954?text=Hello%20H.K.%20Tuition%2C%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener noreferrer" data-track="whatsapp" data-location="hero">Book Free Demo Class on WhatsApp</a>
+          <a class="button button-secondary" href="tel:+917043314954" data-track="call" data-location="hero">Call +91 70433 14954</a>
+        </div>
+        <p class="batch-note">Flexible morning &amp; evening batches, planned by standard and medium.</p>
+      </div>
+      <div class="hero-bottom container"><span>Learning support from Jr. KG to 12th</span><span class="hero-bottom-line" aria-hidden="true"></span><span>Vatva · Ahmedabad 382405</span></div>
+    </section>
+
+    <section class="section section-courses" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Find the right batch</p>
+          <h2 id="courses-title">Learning that fits each stage</h2>
+          <p>Choose a class group and medium to explore subjects, faculty, and available batch options.</p>
+        </div>
+        <div class="course-browser depth-panel reveal">
+          <div class="filter-block">
+            <span class="filter-label" id="stage-label">Class or stream</span>
+            <div class="filter-row" role="group" aria-labelledby="stage-label" data-filter-group="stage">
+              <button class="filter-chip is-selected" type="button" data-filter-value="all" aria-pressed="true">All classes</button>
+              <button class="filter-chip" type="button" data-filter-value="foundation" aria-pressed="false">Jr. KG–4th</button>
+              <button class="filter-chip" type="button" data-filter-value="school" aria-pressed="false">5th–10th</button>
+              <button class="filter-chip" type="button" data-filter-value="commerce" aria-pressed="false">Commerce</button>
+              <button class="filter-chip" type="button" data-filter-value="arts" aria-pressed="false">Arts</button>
+            </div>
+          </div>
+          <div class="filter-block medium-filter-block">
+            <span class="filter-label" id="medium-label">Medium</span>
+            <div class="filter-row" role="group" aria-labelledby="medium-label" data-filter-group="medium">
+              <button class="filter-chip is-selected" type="button" data-filter-value="all" aria-pressed="true">All mediums</button>
+              <button class="filter-chip" type="button" data-filter-value="english" aria-pressed="false">English</button>
+              <button class="filter-chip" type="button" data-filter-value="gujarati" aria-pressed="false">Gujarati</button>
+              <button class="filter-chip" type="button" data-filter-value="hindi" aria-pressed="false">Hindi</button>
+            </div>
+          </div>
+          <p class="filter-result" id="filterResult" role="status" aria-live="polite">Showing all 5 course groups.</p>
+        </div>
+
+        <div class="course-grid" id="courseGrid">
+          <article class="course-card depth-card reveal" data-course data-stage="foundation" data-medium="english gujarati hindi" data-tilt-card>
+            <div class="course-card-top"><span class="course-index">01</span><span class="course-tag">Foundation</span></div>
+            <h3>Jr. KG to 4th Std</h3>
+            <p class="course-subtitle">Strong early learning, one clear step at a time.</p>
+            <h4>Subjects</h4><p>English, Maths, EVS, Hindi, Gujarati, Foundation</p>
+            <p class="faculty-line"><strong>Lead Faculty:</strong> Rajni Rathore</p>
+            <p class="faculty-note">English &amp; Maths doubts with Shivani Rathore</p>
+            <a class="text-link" href="#demo" data-course-select="Jr. KG to 4th Std">Ask about this batch <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="course-card depth-card reveal" data-course data-stage="school" data-medium="english gujarati hindi" data-tilt-card>
+            <div class="course-card-top"><span class="course-index">02</span><span class="course-tag">Middle school</span></div>
+            <h3>5th to 8th Std</h3>
+            <p class="course-subtitle">Make core concepts easier to understand and use.</p>
+            <h4>Subjects</h4><p>Science, Social Science (SS), English, Maths</p>
+            <p class="faculty-line"><strong>Faculty:</strong> Shivani Rathore</p>
+            <a class="text-link" href="#demo" data-course-select="5th to 8th Std">Ask about this batch <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="course-card depth-card reveal" data-course data-stage="school" data-medium="english gujarati hindi" data-tilt-card>
+            <div class="course-card-top"><span class="course-index">03</span><span class="course-tag">Board preparation</span></div>
+            <h3>9th &amp; 10th Std</h3>
+            <p class="course-subtitle">Structured support for classes and board exams.</p>
+            <h4>Subjects</h4><p>Science, Social Science (SS), English, Maths</p>
+            <p class="faculty-line"><strong>Faculty:</strong> Shivani Rathore</p>
+            <a class="text-link" href="#demo" data-course-select="9th &amp; 10th Std">Ask about this batch <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="course-card depth-card reveal" data-course data-stage="commerce" data-medium="english gujarati hindi" data-tilt-card>
+            <div class="course-card-top"><span class="course-index">04</span><span class="course-tag">Commerce</span></div>
+            <h3>11th &amp; 12th Commerce</h3>
+            <p class="course-subtitle">Subject guidance with regular practice and review.</p>
+            <h4>Subjects</h4><p>Accounts (A/C), Statistics (Stat), Economics (Eco), Business Administration (BA), English</p>
+            <p class="faculty-line"><strong>Faculty:</strong> Shivani Rathore</p>
+            <a class="text-link" href="#demo" data-course-select="11th &amp; 12th Commerce">Ask about this batch <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="course-card depth-card reveal" data-course data-stage="arts" data-medium="english gujarati hindi" data-tilt-card>
+            <div class="course-card-top"><span class="course-index">05</span><span class="course-tag">Arts</span></div>
+            <h3>11th &amp; 12th Arts</h3>
+            <p class="course-subtitle">Build subject confidence and connect key ideas.</p>
+            <h4>Subjects</h4><p>Business Administration (BA), Economics (Eco), English, Psychology, Philosophy</p>
+            <p class="faculty-line"><strong>Faculty:</strong> Shivani Rathore</p>
+            <a class="text-link" href="#demo" data-course-select="11th &amp; 12th Arts">Ask about this batch <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
       </div>
-    </div>
+    </section>
+
+    <section class="section section-story" id="story" aria-labelledby="story-title">
+      <div class="container story-layout">
+        <div class="story-intro reveal">
+          <p class="eyebrow">A thoughtful way to learn</p>
+          <h2 id="story-title">Clear concepts make confident learners</h2>
+          <p>H.K. Tuition supports students across Vatva with steady teaching, personal mentoring, and an environment where learning can feel clear and stress-free.</p>
+          <a class="button button-secondary" href="#demo">Explore a demo class</a>
+        </div>
+        <div class="story-cards">
+          <article class="story-card reveal" data-tilt-card>
+            <span class="story-number">01 / Vision</span>
+            <h3>Understanding that lasts</h3>
+            <p>To build deep conceptual understanding rather than rote memorization in every student of Vatva, Ahmedabad—helping learners from Jr. KG to 12th board exams become confident, analytical, and academically strong.</p>
+          </article>
+          <article class="story-card reveal" data-tilt-card>
+            <span class="story-number">02 / Mission</span>
+            <h3>Support, structure, and care</h3>
+            <p>Small, structured batches with personal attention, regular tests, and dedicated doubt-solving across CBSE and GSEB in English, Gujarati, and Hindi medium.</p>
+          </article>
+          <article class="story-card reveal" data-tilt-card>
+            <span class="story-number">03 / Our story</span>
+            <h3>Rooted in Vatva</h3>
+            <p>Founded in Vatva, Ahmedabad, H.K. Tuition mentors learners from foundational Jr. KG–4th basics through 10th and 12th Commerce and Arts board success.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-teachers" id="teachers" aria-labelledby="teachers-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Meet the educators</p>
+          <h2 id="teachers-title">Guidance that knows each learner</h2>
+          <p>Teachers work closely with students to strengthen concepts and make room for questions.</p>
+        </div>
+        <div class="teacher-grid">
+          <article class="teacher-card depth-card reveal" data-tilt-card>
+            <img src="assets/images/hero-imag.webp" alt="Shivani Rathore, lead educator" class="teacher-photo" width="1200" height="1600" loading="lazy" decoding="async">
+            <div class="teacher-info"><p class="teacher-role">Lead Educator · 5th–12th Commerce &amp; Arts</p><h3>Shivani Rathore</h3><p>Teaches Science, Social Science, English, and Maths for 5th–10th, plus Commerce and Arts for 11th–12th. She also supports primary English and Maths doubts.</p></div>
+          </article>
+          <article class="teacher-card depth-card reveal" data-tilt-card>
+            <img src="assets/images/rajni-portrait.webp" alt="Rajni Rathore, foundation educator" class="teacher-photo" width="480" height="600" loading="lazy" decoding="async">
+            <div class="teacher-info"><p class="teacher-role">Foundation Educator · Jr. KG–4th Std</p><h3>Rajni Rathore</h3><p>Guides young learners across all subjects with patient reading practice, handwriting care, and daily school homework support.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Life at H.K. Tuition</p>
+          <h2 id="gallery-title">Learning, friendship, and celebration</h2>
+          <p>A glimpse of classroom learning, celebrations, and the community around H.K. Tuition.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-tile gallery-feature reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: faculty group photo" data-photo-index="1"><img src="assets/images/IMG-20261207-WA0021.jpg" alt="H.K. Tuition teachers standing together at school" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Faculty group photo</figcaption></figure>
+          
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: outdoor outing" data-photo-index="2"><img src="assets/images/IMG-20261207-WA0022.jpg" alt="Students and teacher enjoying an outdoor group outing" width="1599" height="899" loading="lazy" decoding="async"><figcaption>Outdoor outing</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: student gathering" data-photo-index="3"><img src="assets/images/IMG-20261207-WA0023.jpg" alt="Students together during an outdoor school gathering" width="1599" height="899" loading="lazy" decoding="async"><figcaption>Student gathering</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: classroom moments" data-photo-index="4"><img src="assets/images/IMG-20261207-WA0024.jpg" alt="Teacher taking a classroom selfie with students" width="1280" height="960" loading="lazy" decoding="async"><figcaption>Classroom moments</figcaption></figure>
+         
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: student celebration" data-photo-index="5"><img src="assets/images/IMG-20261207-WA0027.jpg" alt="Students and teacher sharing an indoor celebration" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Student celebration</figcaption></figure>
+         
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: school community" data-photo-index="6"><img src="assets/images/IMG-20261207-WA0025.jpg" alt="Large H.K. Tuition student group at school" width="1280" height="853" loading="lazy" decoding="async"><figcaption>School community</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: outdoor activity" data-photo-index="7"><img src="assets/images/IMG-20261207-WA0026.jpg" alt="Teacher and students at an outdoor activity" width="1280" height="960" loading="lazy" decoding="async"><figcaption>Outdoor activity</figcaption></figure>
+         
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: community moments" data-photo-index="8"><img src="assets/images/IMG-20261207-WA0028.jpg" alt="Students and teacher together indoors" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Community moments</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: student gathering" data-photo-index="9"><img src="assets/images/IMG-20261207-WA0029.jpg" alt="Teacher and students at an indoor celebration" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Student gathering</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: group celebration" data-photo-index="10"><img src="assets/images/IMG-20261207-WA0030.jpg" alt="Students and teacher at an indoor gathering" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Group celebration</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: classroom community" data-photo-index="11"><img src="assets/images/IMG-20261207-WA0031.jpg" alt="Teacher and students sharing a school moment" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Classroom community</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: outdoor moments" data-photo-index="12"><img src="assets/images/IMG-20261207-WA0032.jpg" alt="Students and teacher at an outdoor event" width="1280" height="960" loading="lazy" decoding="async"><figcaption>Outdoor moments</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: student outing" data-photo-index="13"><img src="assets/images/IMG-20261207-WA0033.jpg" alt="Students and teachers together at an evening outing" width="1156" height="520" loading="lazy" decoding="async"><figcaption>Student outing</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: classroom group" data-photo-index="14"><img src="assets/images/IMG-20261207-WA0034.jpg" alt="Classroom selfie with H.K. Tuition students" width="1280" height="960" loading="lazy" decoding="async"><figcaption>Classroom group</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: evening celebration" data-photo-index="15"><img src="assets/images/IMG-20261207-WA0035.jpg" alt="Students and teacher at an evening gathering" width="1156" height="520" loading="lazy" decoding="async"><figcaption>Evening celebration</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: student gathering" data-photo-index="16"><img src="assets/images/IMG-20261207-WA0036.jpg" alt="Teacher and students together outdoors" width="1280" height="575" loading="lazy" decoding="async"><figcaption>Student gathering</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: school community" data-photo-index="17"><img src="assets/images/IMG-20261207-WA0037.jpg" alt="Teacher with students at a group celebration" width="1280" height="575" loading="lazy" decoding="async"><figcaption>School community</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: school celebration" data-photo-index="18"><img src="assets/images/IMG-20261207-WA0038.jpg" alt="Teacher and students together during a school event" width="1280" height="575" loading="lazy" decoding="async"><figcaption>School celebration</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: teacher and students" data-photo-index="19"><img src="assets/images/IMG-20261207-WA0039.jpg" alt="Teacher with students in a classroom" width="720" height="1280" loading="lazy" decoding="async"><figcaption>Teacher and students</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: learning together" data-photo-index="20"><img src="assets/images/IMG-20261207-WA0040.jpg" alt="Teacher with students after class" width="720" height="1280" loading="lazy" decoding="async"><figcaption>Learning together</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: classroom group" data-photo-index="21"><img src="assets/images/IMG-20261207-WA0041.jpg" alt="Students in a classroom with their teacher" width="1156" height="652" loading="lazy" decoding="async"><figcaption>Classroom group</figcaption></figure>
+          <figure class="gallery-tile reveal" data-tilt-card tabindex="0" role="button" aria-label="Open photo: school celebration" data-photo-index="22"><img src="assets/images/IMG-20261207-WA0042.jpg" alt="Teacher and students celebrating at school" width="720" height="1280" loading="lazy" decoding="async"><figcaption>School celebration</figcaption></figure>
+          
+        </div>
+        <div class="gallery-actions"><button type="button" id="galleryToggle" class="button button-secondary" aria-expanded="false" aria-controls="galleryGrid" hidden>View all photos</button></div>
+      </div>
+    </section>
+
+    <section class="section section-faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="faq-heading reveal"><p class="eyebrow">Answers for parents</p><h2 id="faq-title">Frequently asked questions</h2><p>Quick details about classes, batches, and getting started.</p><a class="text-link" href="#demo">Still have a question? Send an inquiry <span aria-hidden="true">↗</span></a></div>
+        <div class="faq-list reveal">
+          <details class="faq-item" open><summary>What boards and mediums are taught?</summary><p>H.K. Tuition teaches both <strong>CBSE and GSEB</strong> in <strong>English, Gujarati, and Hindi Medium</strong>, from Jr. KG through 12th Commerce and Arts.</p></details>
+          <details class="faq-item"><summary>When are the batches held?</summary><p>Multiple flexible morning and evening batches are tailored by standard and medium.</p></details>
+          <details class="faq-item"><summary>Will my child get personal attention?</summary><p>Small, structured batches support personal attention, regular tests, and a comfortable pace for questions.</p></details>
+          <details class="faq-item"><summary>How are student doubts handled?</summary><p>Dedicated doubt-solving sessions help students revisit difficult topics. Shivani Rathore also supports Jr. KG–4th English and Maths doubts.</p></details>
+          <details class="faq-item"><summary>How do I book a demo class?</summary><p>Fill in the demo inquiry form and consent to open a pre-filled WhatsApp message to +91 70433 14954, or call directly.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="location" aria-labelledby="location-title">
+      <div class="container contact-layout">
+        <div class="location-content reveal">
+          <p class="eyebrow">Visit H.K. Tuition</p>
+          <h2 id="location-title">Find us in Vatva, Ahmedabad</h2>
+          <p class="address-line">B-304, Swaminarayan Park-8, Near Dev Manek Residency, Vatva Canal Road, Vatva, Ahmedabad, Gujarat 382405</p>
+          <p><strong>Phone &amp; WhatsApp</strong><br><a class="phone-link" href="tel:+917043314954" data-track="call" data-location="location">+91 70433 14954</a></p>
+          <a class="button button-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=B-304%2C+Swaminarayan+Park-8%2C+Vatva+Canal+Road%2C+Vatva%2C+Ahmedabad%2C+Gujarat+382405" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe class="map-frame" title="Map to H.K. Tuition at Swaminarayan Park-8, Vatva, Ahmedabad 382405" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m2!2m1!1sB-304,+Swaminarayan+Park-8,+Vatva+Canal+Road,+Vatva,+Ahmedabad,+Gujarat+382405"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-demo" id="demo" aria-labelledby="demo-title">
+      <div class="container demo-layout">
+        <div class="demo-copy reveal"><p class="eyebrow">Take the first step</p><h2 id="demo-title">Book a free demo class</h2><p>Share a few details and we’ll open a ready-to-send WhatsApp inquiry. Your information stays in this form until you choose to send it.</p><p class="demo-phone">Prefer to call? <a href="tel:+917043314954" data-track="call" data-location="demo">+91 70433 14954</a></p></div>
+        <form id="demoInquiryForm" class="demo-form depth-panel reveal">
+          <div class="form-field"><label for="parentName">Parent / student name</label><input type="text" id="parentName" name="parentName" class="form-control" autocomplete="name" minlength="2" maxlength="80" required></div>
+          <div class="form-pair">
+            <div class="form-field"><label for="inquiryClass">Standard</label><select id="inquiryClass" name="inquiryClass" class="form-control" required><option value="Jr. KG to 4th Std">Jr. KG to 4th Std</option><option value="5th to 8th Std">5th to 8th Std</option><option value="9th &amp; 10th Std">9th &amp; 10th Std</option><option value="11th &amp; 12th Commerce">11th &amp; 12th Commerce</option><option value="11th &amp; 12th Arts">11th &amp; 12th Arts</option></select></div>
+            <div class="form-field"><label for="inquiryTiming">Preferred timing</label><select id="inquiryTiming" name="inquiryTiming" class="form-control" required><option value="Flexible / discuss">Flexible / discuss</option><option value="Morning batch">Morning batch</option><option value="Evening batch">Evening batch</option></select></div>
+          </div>
+          <div class="form-field"><label for="inquiryBoardMedium">Board &amp; medium</label><select id="inquiryBoardMedium" name="inquiryBoardMedium" class="form-control" required><option value="CBSE — English Medium">CBSE · English Medium</option><option value="CBSE — Gujarati Medium">CBSE · Gujarati Medium</option><option value="CBSE — Hindi Medium">CBSE · Hindi Medium</option><option value="GSEB — English Medium">GSEB · English Medium</option><option value="GSEB — Gujarati Medium">GSEB · Gujarati Medium</option><option value="GSEB — Hindi Medium">GSEB · Hindi Medium</option></select></div>
+          <label class="consent-row" for="dpdpConsent"><input type="checkbox" id="dpdpConsent" name="dpdpConsent" required><span>I consent to share these details with H.K. Tuition on WhatsApp to arrange a demo class. Read the <a href="privacy-dpdp.html">DPDP Privacy Notice</a>.</span></label>
+          <button type="submit" class="button button-whatsapp">Continue to WhatsApp <span aria-hidden="true">↗</span></button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
-  <!-- Accessible Lightbox Modal -->
-  <div id="photoLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged Student Photo">
-    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close photo">&times;</button>
-    <img id="lightboxImg" src="" alt="">
+  <section class="studio-signature" aria-label="Digital craftsmanship by NAND Lab">
+    <div class="studio-signature-inner">
+      <div class="studio-signature-copy">
+        <p class="eyebrow">Digital Craftsmanship</p>
+        <p class="studio-signature-message">Crafted by NAND Lab — Want a fast, modern 3D website like this?</p>
+      </div>
+      <a class="studio-signature-link" href="https://nandlab.in" target="_blank" rel="noopener noreferrer">Explore NAND Lab <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand-link footer-brand" href="#home" aria-label="H.K. Tuition home"><img src="assets/images/logo.svg" alt="H.K. Tuition" width="220" height="52" loading="lazy"></a>
+      <p>Personal attention from Jr. KG to 12th · Vatva, Ahmedabad</p>
+      <a href="privacy-dpdp.html">Privacy &amp; DPDP</a>
+      <small>© 2026 H.K. Tuition</small>
+    </div>
+  </footer>
+
+  <div id="photoLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close photo">×</button>
+    <button type="button" id="lightboxPrev" class="lightbox-nav lightbox-prev" aria-label="Previous photo">Previous</button>
+    <img id="lightboxImg" src="" alt="" width="900" height="675">
     <p id="lightboxCaption" class="lightbox-caption"></p>
+    <span id="lightboxCounter" class="lightbox-counter" aria-live="polite"></span>
+    <button type="button" id="lightboxNext" class="lightbox-nav lightbox-next" aria-label="Next photo">Next</button>
   </div>
 
-  <!-- Sticky Mobile Bottom CTA Bar -->
-  <div class="sticky-mobile-bar" role="region" aria-label="Quick Contact Actions">
-    <a href="tel:+917043314954" class="btn btn-outline btn-sm magnetic-btn" data-track="call" data-location="sticky_mobile">Call Now</a>
-    <a href="https://wa.me/917043314954?text=Hello%20H.K.%20Tuition%2C%20I%20would%20like%20to%20book%20a%20Free%20Demo%20Class." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm magnetic-btn" data-track="whatsapp" data-location="sticky_mobile">WhatsApp Demo</a>
-  </div>
+  <nav class="mobile-contact-bar" aria-label="Quick contact">
+    <a href="tel:+917043314954" class="button button-secondary" data-track="call" data-location="sticky_mobile">Call</a>
+    <a href="https://wa.me/917043314954?text=Hello%20H.K.%20Tuition%2C%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener noreferrer" class="button button-whatsapp" data-track="whatsapp" data-location="sticky_mobile">WhatsApp Demo</a>
+  </nav>
 
-  <!-- Pinned GSAP 3.12.5 + ScrollTrigger + App Engine (Deferred — Zero Render Blocking) -->
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
-  <script src="/assets/js/main.js?v=20261207-gsap-book" defer></script>
+  <script src="assets/js/hero-particles.js?v=20261209-hero-dark" defer></script>
+  <script src="assets/js/main.js?v=20261209-logo-loader" defer></script>
 </body>
 </html>
